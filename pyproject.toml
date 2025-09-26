@@ -1,0 +1,45 @@
+[project]
+name = "boto3-demo"
+version = "0.1.0"
+description = "Project to demo boto3 best practices and unit tests."
+authors = [
+    {name = "Paul Martins", email = "pm@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3 (>=1.40.36,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "src"}]
+
+[tool.poetry.group.dev.dependencies]
+moto = "^5.1.13"
+pytest = "^8.4.2"
+ruff = "^0.13.1"
+isort = "^6.0.1"
+black = "^25.9.0"
+coverage = "^7.10.7"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.black]
+line-length = 120
+
+[tool.ruff]
+line-length = 120
+
+[tool.isort]
+profile = "black"
+
+[tool.coverage.run]
+omit = ["tests/*"]
+
+[tool.coverage.report]
+fail_under = 98
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
