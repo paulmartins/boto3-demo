@@ -1,9 +1,9 @@
 [project]
-name = "boto3-demo"
+name = "{{ cookiecutter.__project_slug }}"
 version = "0.1.0"
 description = "Project to demo boto3 best practices and unit tests."
 authors = [
-    {name = "Paul Martins", email = "pm@example.com"}
+    {name = "{{ cookiecutter.full_name }}", email = "{{ cookiecutter.email }}"}
 ]
 readme = "README.md"
 requires-python = ">=3.13"

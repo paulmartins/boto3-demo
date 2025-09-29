@@ -1,0 +1,6 @@
+{
+    "project_name": "",
+    "full_name": "John Doe",
+    "email": "jdoe@example.com",
+    "__project_slug": "{{ cookiecutter.project_name.replace('-', '_') }}"
+}
